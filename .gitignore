@@ -54,3 +54,7 @@ tmp/
 **/datasets/
 *.pth
 *.pt
+
+# 爬虫网页原始缓存
+2025编程集训/crawled_htm_files/*.html
+2025编程集训/crawled_htm_files/*.htm
