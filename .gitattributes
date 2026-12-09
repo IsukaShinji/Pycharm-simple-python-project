@@ -1,4 +1,4 @@
-# 爬虫抓取的网页缓存不计入语言统计
-2025编程集训/crawled_htm_files/** linguist-vendored
-*.html linguist-vendored
-*.htm linguist-vendored
+# 爬虫缓存与生成页不计入语言统计
+2025编程集训/crawled_htm_files/** linguist-generated=true linguist-vendored
+*.html linguist-generated=true linguist-vendored
+*.htm linguist-generated=true linguist-vendored
